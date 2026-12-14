@@ -81,3 +81,5 @@ To grade it locally with the competition kit:
 ```sh
 node cli/makefun.mjs grade-local --kit . --bot <this repository> --driver process
 ```
+
+Entry for the make.fun bounty: https://make.fun/bounty/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750
